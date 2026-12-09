@@ -631,6 +631,14 @@
       "mean_lift": -0.10511363636363634,
       "gate": 0.03,
       "active": false
+    },
+    {
+      "version": "SPY-2026-12-09",
+      "mean_accuracy": 0.4915730337078652,
+      "mean_baseline": 0.5955056179775281,
+      "mean_lift": -0.10393258426966288,
+      "gate": 0.03,
+      "active": false
     }
   ]
 }
