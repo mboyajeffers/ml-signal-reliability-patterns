@@ -94,3 +94,4 @@
 {"date": "2026-12-30", "ticker": "SPY", "model_version": "SPY-2026-12-30", "active": false, "mean_accuracy": 0.4943181818181818, "mean_baseline": 0.5909090909090908, "mean_lift": -0.09659090909090912, "prediction": null}
 {"date": "2026-12-31", "ticker": "SPY", "model_version": "SPY-2026-12-31", "active": false, "mean_accuracy": 0.5028409090909091, "mean_baseline": 0.5880681818181818, "mean_lift": -0.0852272727272727, "prediction": null}
 {"date": "2027-01-01", "ticker": "SPY", "model_version": "SPY-2027-01-01", "active": false, "mean_accuracy": 0.5255681818181818, "mean_baseline": 0.5852272727272727, "mean_lift": -0.05965909090909091, "prediction": null}
+{"date": "2027-01-02", "ticker": "SPY", "model_version": "SPY-2027-01-02", "active": false, "mean_accuracy": 0.5140449438202247, "mean_baseline": 0.5758426966292134, "mean_lift": -0.061797752808988735, "prediction": null}
